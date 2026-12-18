@@ -1,4 +1,4 @@
-![Clock Cuties](images/banner.png)
+![Clock Cuties](banner.png)
 
 # Clock Cuties 🐻
 
@@ -10,8 +10,8 @@ Clock Cuties is a small, free app for **Windows** and **Mac**. When you start a 
 
 | Your computer | Download |
 |---|---|
-| **Windows** 10 or 11 | [ClockCutiesWindows.zip](downloads/ClockCutiesWindows.zip) |
-| **Mac** (macOS 11 or newer) | [ClockCutiesMac.zip](downloads/ClockCutiesMac.zip) |
+| **Windows** 10 or 11 | [ClockCutiesWindows.zip](ClockCutiesWindows.zip) |
+| **Mac** (macOS 11 or newer) | [ClockCutiesMac.zip](ClockCutiesMac.zip) |
 
 Click the link for your computer, then click the **Download raw file** button (the small download arrow on the right side of the page that opens).
 
@@ -19,19 +19,19 @@ Click the link for your computer, then click the **Download raw file** button (t
 
 During a focus session, the cuties sit on top of the clock:
 
-![Clock Cuties covering the Windows clock](images/windows-focus.png)
+![Clock Cuties covering the Windows clock](windows-focus.png)
 
 When time is up, the stars celebrate and your clock comes back:
 
-![Focus done](images/times-up.png)
+![Focus done](times-up.png)
 
 On a Mac, the cuties cover the clock in the menu bar at the top of the screen:
 
-![Clock Cuties on Mac](images/mac-focus.png)
+![Clock Cuties on Mac](mac-focus.png)
 
 There are 13 original characters, including animals and little kids:
 
-![The characters](images/characters.png)
+![The characters](characters.png)
 
 ## Features
 
